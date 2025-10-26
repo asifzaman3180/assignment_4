@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 int main() {
-    printf("Rinza Faria Pinkey \n");
-    printf("ID: 2312276129");
+    printf("Name : Fuad Ali Bakul \n");
+    printf("ID: 2311176144");
 
     return 0;
 }
