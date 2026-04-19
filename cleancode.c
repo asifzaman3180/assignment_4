@@ -91,4 +91,4 @@ void findTopper(char names[][10],int marks[STUDENTS][SUBJECTS]){
 
 
        printf("\nTopper: %s with total marks = %d\n",names[topperIndex],maxTotal);
-}
+} 
